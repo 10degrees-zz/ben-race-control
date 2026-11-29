@@ -153,14 +153,14 @@ window.RACE_DATA = {
       "equipment_setup": null,
       "pre_arrival_setup": null,
       "old_mile": 6,
-      "route_mile": 6.259
+      "route_mile": 6.247
     },
     {
       "checkpoint_id": "crew-01",
       "sequence": 3,
       "type": "Crew",
       "name": "Lewes High Street",
-      "mile": 8.135,
+      "mile": 8.12,
       "cutoff_min": null,
       "what3words": null,
       "planned_use": "Yes",
@@ -288,7 +288,7 @@ window.RACE_DATA = {
       "longitude": 0.017382,
       "parking_url": "https://www.google.com/maps/dir/?api=1&destination=50.87494764064522%2C0.017498441503114987",
       "old_mile": 8,
-      "route_mile": 8.135
+      "route_mile": 8.12
     },
     {
       "checkpoint_id": "aid-glynde",
@@ -324,7 +324,7 @@ window.RACE_DATA = {
       "equipment_setup": null,
       "pre_arrival_setup": null,
       "old_mile": 11,
-      "route_mile": 11.401
+      "route_mile": 11.379
     },
     {
       "checkpoint_id": "aid-alfriston",
@@ -360,7 +360,7 @@ window.RACE_DATA = {
       "equipment_setup": null,
       "pre_arrival_setup": null,
       "old_mile": 18.6,
-      "route_mile": 19.159
+      "route_mile": 19.122
     },
     {
       "checkpoint_id": "aid-jevington",
@@ -396,7 +396,8 @@ window.RACE_DATA = {
       "equipment_setup": null,
       "pre_arrival_setup": null,
       "old_mile": 22.2,
-      "route_mile": 23.035
+      "route_mile": 22.99,
+      "approximate": true
     },
     {
       "checkpoint_id": "crew-02",
@@ -598,7 +599,7 @@ window.RACE_DATA = {
       "sequence": 8,
       "type": "Crew",
       "name": "East Dean",
-      "mile": 26.444,
+      "mile": 26.394,
       "cutoff_min": null,
       "what3words": null,
       "planned_use": "Yes",
@@ -726,7 +727,7 @@ window.RACE_DATA = {
       "longitude": 0.2067612,
       "parking_url": "https://www.google.com/maps/dir/?api=1&destination=Horsefield%20Car%20Park%2C%20Village%20Green%20Ln%2C%20East%20Dean%2C%20Eastbourne%20BN20%200DA",
       "old_mile": 27.9,
-      "route_mile": 26.444
+      "route_mile": 26.394
     },
     {
       "checkpoint_id": "aid-east-dean",
@@ -762,14 +763,15 @@ window.RACE_DATA = {
       "equipment_setup": null,
       "pre_arrival_setup": null,
       "old_mile": 27.2,
-      "route_mile": 26.908
+      "route_mile": 26.857,
+      "approximate": true
     },
     {
       "checkpoint_id": "crew-04",
       "sequence": 10,
       "type": "Crew",
       "name": "Seven Sisters Country Park",
-      "mile": 30.921,
+      "mile": 30.862,
       "cutoff_min": null,
       "what3words": null,
       "planned_use": "Yes",
@@ -909,7 +911,7 @@ window.RACE_DATA = {
       "longitude": 0.1542627,
       "parking_url": "https://www.google.com/maps/dir/?api=1&destination=Seven%20Sisters%20Car%20Park%2C%20Litlington%20Rd%2C%20Exceat%2C%20Seaford%20BN25%204AD",
       "old_mile": 32.6,
-      "route_mile": 30.921
+      "route_mile": 30.862
     },
     {
       "checkpoint_id": "aid-litlington",
@@ -945,14 +947,14 @@ window.RACE_DATA = {
       "equipment_setup": null,
       "pre_arrival_setup": null,
       "old_mile": 33.7,
-      "route_mile": 33.426
+      "route_mile": 33.363
     },
     {
       "checkpoint_id": "crew-05",
       "sequence": 12,
       "type": "Crew",
       "name": "Bo Peep",
-      "mile": 37.073,
+      "mile": 37.005,
       "cutoff_min": null,
       "what3words": null,
       "planned_use": "Yes",
@@ -1098,14 +1100,14 @@ window.RACE_DATA = {
       "longitude": 0.119258,
       "parking_url": "https://www.google.com/maps/dir/?api=1&destination=50.825774%2C0.119258",
       "old_mile": 38.7,
-      "route_mile": 37.073
+      "route_mile": 37.005
     },
     {
       "checkpoint_id": "crew-06",
       "sequence": 13,
       "type": "Crew",
       "name": "Firle Beacon",
-      "mile": 38.906,
+      "mile": 38.833,
       "cutoff_min": null,
       "what3words": null,
       "planned_use": "Yes",
@@ -1257,7 +1259,7 @@ window.RACE_DATA = {
       "longitude": 0.08344,
       "parking_url": "https://www.google.com/maps/dir/?api=1&destination=50.833589%2C0.08344",
       "old_mile": 40.6,
-      "route_mile": 38.906
+      "route_mile": 38.833
     },
     {
       "checkpoint_id": "aid-southease",
@@ -1293,7 +1295,7 @@ window.RACE_DATA = {
       "equipment_setup": null,
       "pre_arrival_setup": null,
       "old_mile": 42.8,
-      "route_mile": 42.743
+      "route_mile": 42.662
     },
     {
       "checkpoint_id": "aid-housedean",
@@ -1329,7 +1331,7 @@ window.RACE_DATA = {
       "equipment_setup": null,
       "pre_arrival_setup": null,
       "old_mile": 50,
-      "route_mile": 50.091
+      "route_mile": 49.997
     },
     {
       "arrival32_min": 1396,
@@ -1342,14 +1344,14 @@ window.RACE_DATA = {
       "checkpoint_id": "aid-falmer",
       "sequence": 16,
       "old_mile": 54.2,
-      "route_mile": 54.374
+      "route_mile": 54.274
     },
     {
       "checkpoint_id": "crew-07",
       "sequence": 17,
       "type": "Crew",
       "name": "New crew point",
-      "mile": 58.753,
+      "mile": 58.648,
       "cutoff_min": null,
       "what3words": null,
       "planned_use": "Yes",
@@ -1561,14 +1563,14 @@ window.RACE_DATA = {
       "longitude": -0.15196,
       "parking_url": null,
       "old_mile": 59.3,
-      "route_mile": 58.753
+      "route_mile": 58.648
     },
     {
       "checkpoint_id": "crew-08",
       "sequence": 18,
       "type": "Crew",
       "name": "Summer Down Car Park",
-      "mile": 61.582,
+      "mile": 61.472,
       "cutoff_min": null,
       "what3words": null,
       "planned_use": "Yes",
@@ -1786,7 +1788,7 @@ window.RACE_DATA = {
       "longitude": -0.194252,
       "parking_url": "https://www.google.com/maps/dir/?api=1&destination=50.888247%2C-0.194252",
       "old_mile": 63.3,
-      "route_mile": 61.582
+      "route_mile": 61.472
     },
     {
       "checkpoint_id": "aid-mile-oak",
@@ -1822,14 +1824,14 @@ window.RACE_DATA = {
       "equipment_setup": null,
       "pre_arrival_setup": null,
       "old_mile": 67,
-      "route_mile": 67.477
+      "route_mile": 67.358
     },
     {
       "checkpoint_id": "crew-09",
       "sequence": 20,
       "type": "Crew",
       "name": "Beeding Hill Car Park",
-      "mile": 69.588,
+      "mile": 69.465,
       "cutoff_min": null,
       "what3words": null,
       "planned_use": "Yes",
@@ -1981,14 +1983,14 @@ window.RACE_DATA = {
       "longitude": -0.284551,
       "parking_url": "https://www.google.com/maps/dir/?api=1&destination=50.873962%2C-0.284551",
       "old_mile": 70.6,
-      "route_mile": 69.588
+      "route_mile": 69.465
     },
     {
       "checkpoint_id": "crew-10",
       "sequence": 21,
       "type": "Crew",
       "name": "Botolphs Lay-by",
-      "mile": 70.369,
+      "mile": 70.245,
       "cutoff_min": null,
       "what3words": null,
       "planned_use": "No",
@@ -2128,14 +2130,14 @@ window.RACE_DATA = {
       "longitude": -0.299423,
       "parking_url": "https://www.google.com/maps/dir/?api=1&destination=50.871887%2C-0.299423",
       "old_mile": 71.4,
-      "route_mile": 70.369
+      "route_mile": 70.245
     },
     {
       "checkpoint_id": "crew-11",
       "sequence": 22,
       "type": "Crew",
       "name": "Findon",
-      "mile": 75.344,
+      "mile": 75.208,
       "cutoff_min": null,
       "what3words": null,
       "planned_use": "Yes",
@@ -2335,7 +2337,7 @@ window.RACE_DATA = {
       "longitude": -0.382457,
       "parking_url": "https://www.google.com/maps/dir/?api=1&destination=50.864934%2C-0.382457",
       "old_mile": 77.5,
-      "route_mile": 75.344
+      "route_mile": 75.208
     },
     {
       "checkpoint_id": "aid-findon",
@@ -2371,14 +2373,14 @@ window.RACE_DATA = {
       "equipment_setup": null,
       "pre_arrival_setup": null,
       "old_mile": 77.8,
-      "route_mile": 78.499
+      "route_mile": 78.356
     },
     {
       "checkpoint_id": "crew-12",
       "sequence": 24,
       "type": "Crew",
       "name": "Bramber",
-      "mile": 82.191,
+      "mile": 82.04,
       "cutoff_min": null,
       "what3words": null,
       "planned_use": "No",
@@ -2512,14 +2514,14 @@ window.RACE_DATA = {
       "longitude": -0.311944,
       "parking_url": "https://www.google.com/maps/dir/?api=1&destination=50.883126%2C-0.311944",
       "old_mile": 83.2,
-      "route_mile": 82.191
+      "route_mile": 82.04
     },
     {
       "checkpoint_id": "crew-13",
       "sequence": 25,
       "type": "Crew",
       "name": "Devil’s Dyke",
-      "mile": 88.528,
+      "mile": 88.363,
       "cutoff_min": null,
       "what3words": null,
       "planned_use": "Yes",
@@ -2647,7 +2649,7 @@ window.RACE_DATA = {
       "longitude": -0.212286,
       "parking_url": "https://www.google.com/maps/dir/?api=1&destination=50.885444%2C-0.212286",
       "old_mile": 89.3,
-      "route_mile": 88.528
+      "route_mile": 88.363
     },
     {
       "checkpoint_id": "aid-fulking",
@@ -2683,14 +2685,14 @@ window.RACE_DATA = {
       "equipment_setup": null,
       "pre_arrival_setup": null,
       "old_mile": 88.7,
-      "route_mile": 89.432
+      "route_mile": 89.266
     },
     {
       "checkpoint_id": "crew-14",
       "sequence": 27,
       "type": "Crew",
       "name": "Clayton Windmills",
-      "mile": 93.374,
+      "mile": 93.201,
       "cutoff_min": null,
       "what3words": null,
       "planned_use": "Yes",
@@ -2842,7 +2844,7 @@ window.RACE_DATA = {
       "longitude": -0.148269,
       "parking_url": "https://www.google.com/maps/dir/?api=1&destination=50.905495%2C-0.148269",
       "old_mile": 94.6,
-      "route_mile": 93.374
+      "route_mile": 93.201
     },
     {
       "checkpoint_id": "aid-clayton",
@@ -2878,14 +2880,14 @@ window.RACE_DATA = {
       "equipment_setup": null,
       "pre_arrival_setup": null,
       "old_mile": 93,
-      "route_mile": 93.796
+      "route_mile": 93.622
     },
     {
       "checkpoint_id": "crew-15",
       "sequence": 29,
       "type": "Crew",
       "name": "Ditchling Beacon",
-      "mile": 95.474,
+      "mile": 95.296,
       "cutoff_min": null,
       "what3words": null,
       "planned_use": "Yes",
@@ -3013,7 +3015,7 @@ window.RACE_DATA = {
       "longitude": -0.104979,
       "parking_url": "https://www.google.com/maps/dir/?api=1&destination=50.901021%2C-0.104979",
       "old_mile": 97.6,
-      "route_mile": 95.474
+      "route_mile": 95.296
     },
     {
       "checkpoint_id": "aid-ditchling",
@@ -3049,7 +3051,7 @@ window.RACE_DATA = {
       "equipment_setup": null,
       "pre_arrival_setup": null,
       "old_mile": 99.8,
-      "route_mile": 100.727
+      "route_mile": 100.537
     },
     {
       "checkpoint_id": "finish",
