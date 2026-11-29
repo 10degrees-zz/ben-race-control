@@ -1,5 +1,5 @@
 window.RACE_DATA = {
-  "version": "2026-11-29.2",
+  "version": "2026-11-29.3",
   "status": "29 November route; corrected venue pins; official aid miles and cut-offs; provisional GPX distances and ETAs",
   "source": "Race Control Data",
   "checkpoints": [
@@ -288,7 +288,8 @@ window.RACE_DATA = {
       "longitude": 0.017382,
       "parking_url": "https://www.google.com/maps/dir/?api=1&destination=50.87494764064522%2C0.017498441503114987",
       "old_mile": 8,
-      "route_mile": 8.12
+      "route_mile": 8.12,
+      "display_number": "01"
     },
     {
       "checkpoint_id": "aid-glynde",
@@ -327,8 +328,144 @@ window.RACE_DATA = {
       "route_mile": 11.379
     },
     {
-      "checkpoint_id": "aid-alfriston",
+      "checkpoint_id": "crew-bopeep-out",
       "sequence": 5,
+      "type": "Crew",
+      "name": "Bo Peep Outbound",
+      "mile": 15.781,
+      "cutoff_min": null,
+      "what3words": null,
+      "planned_use": "Yes",
+      "arrival32_min": 654,
+      "departure32_min": 659,
+      "rice_blocks": null,
+      "soreen_portions": null,
+      "potato_portions": null,
+      "honey_halves": null,
+      "marmite_halves": null,
+      "gels": null,
+      "bag_id": "OUT",
+      "meal_water_review": "Portable top-up; agree food allocation with Ben",
+      "sweet_tea": null,
+      "soup": null,
+      "noodles": null,
+      "plain_ml": null,
+      "electrolyte_ml": null,
+      "kit_changes": null,
+      "crew_actions": "Portable food/flasks and foot check; no heavy equipment",
+      "welfare_checks": "Feet, warmth, nausea, alertness; check kit as needed",
+      "stop_category": "Quick",
+      "stop_purpose": "Early welfare and foot check",
+      "optional_nap_min": 0,
+      "nap_guidance": "No planned sleep",
+      "equipment_setup": "Filled flasks, food, compact foot-care kit",
+      "pre_arrival_setup": "Allow 15–25 min walk each way; leave heavy equipment in car",
+      "crew_tasks": [
+        {
+          "id": "crew-bopeep-out-0",
+          "owner": "John",
+          "phase": "Before arrival",
+          "label": "Park safely; confirm permitted access"
+        },
+        {
+          "id": "crew-bopeep-out-1",
+          "owner": "Lily",
+          "phase": "Before arrival",
+          "label": "Keep blister dressings, tape, spare socks and warm layer within reach; unpack only if needed"
+        },
+        {
+          "id": "crew-bopeep-out-2",
+          "owner": "Harry",
+          "phase": "Before arrival",
+          "label": "Check tracker and ETA; prepare labelled food and flasks"
+        },
+        {
+          "id": "crew-bopeep-out-3",
+          "owner": "Harry",
+          "phase": "Before arrival",
+          "label": "Retrieve numbered food bag and check contents against station allocation"
+        },
+        {
+          "id": "crew-bopeep-out-4",
+          "owner": "Harry",
+          "phase": "Before arrival",
+          "label": "Fill and label plain water and electrolyte flasks"
+        },
+        {
+          "id": "crew-bopeep-out-5",
+          "owner": "John",
+          "phase": "Before arrival",
+          "label": "Open rubbish bag and place within reach"
+        },
+        {
+          "id": "crew-bopeep-out-6",
+          "owner": "Harry",
+          "phase": "Before arrival",
+          "label": "Open tracker on phone and confirm latest position"
+        },
+        {
+          "id": "crew-bopeep-out-7",
+          "owner": "Harry",
+          "phase": "During stop",
+          "label": "Record actual arrival; offer agreed food; collect empty flasks and hand over filled ones"
+        },
+        {
+          "id": "crew-bopeep-out-8",
+          "owner": "Lily",
+          "phase": "During stop",
+          "label": "Ask Ben about cold, foot pain, nausea and dizziness; check alertness and ability to respond normally"
+        },
+        {
+          "id": "crew-bopeep-out-9",
+          "owner": "Lily",
+          "phase": "Before Ben departs",
+          "label": "Confirm Ben is warm enough, alert and able to continue safely; check any removed mandatory items are back in vest; seek medical help if concerned"
+        },
+        {
+          "id": "crew-bopeep-out-10",
+          "owner": "Harry",
+          "phase": "Before Ben departs",
+          "label": "Confirm next meeting point and cut-off margin"
+        },
+        {
+          "id": "crew-bopeep-out-11",
+          "owner": "Harry",
+          "phase": "After Ben departs",
+          "label": "Record actual departure and update ETA"
+        },
+        {
+          "id": "crew-bopeep-out-12",
+          "owner": "Lily",
+          "phase": "Before crew departs",
+          "label": "Return dressings, tape, scissors and towel to foot-care box; bag wet clothing separately"
+        },
+        {
+          "id": "crew-bopeep-out-13",
+          "owner": "John",
+          "phase": "Before crew departs",
+          "label": "Recover equipment, collect waste and physically check site and vehicle"
+        },
+        {
+          "id": "crew-bopeep-out-14",
+          "owner": "Harry",
+          "phase": "Before crew departs",
+          "label": "Open next crew pin and confirm route before driver sets off"
+        }
+      ],
+      "approximate": false,
+      "crew_status": "Planned; organiser permission for meeting location not independently confirmed",
+      "parking": "Bo Peep Car Park; approximately 1 km walk each way. Allow 15–25 minutes each way.",
+      "handover_note": "Use agreed on-route meeting coordinates, not the car park.",
+      "latitude": 50.83026314942624,
+      "longitude": 0.12742090750978494,
+      "parking_url": "https://www.google.com/maps/dir/?api=1&destination=50.825774%2C0.119258",
+      "old_mile": 38.7,
+      "route_mile": 15.781,
+      "display_number": "02"
+    },
+    {
+      "checkpoint_id": "aid-alfriston",
+      "sequence": 6,
       "type": "Aid",
       "name": "Alfriston",
       "mile": 18.6,
@@ -360,11 +497,15 @@ window.RACE_DATA = {
       "equipment_setup": null,
       "pre_arrival_setup": null,
       "old_mile": 18.6,
-      "route_mile": 19.122
+      "route_mile": 18.6,
+      "latitude": 50.8074,
+      "longitude": 0.1572,
+      "approximate": true,
+      "location_note": "Old Chapel Centre, High Street / Tye Road BN26 5TL; approximate venue. Alfriston village prohibited to crew."
     },
     {
       "checkpoint_id": "aid-jevington",
-      "sequence": 6,
+      "sequence": 7,
       "type": "Aid",
       "name": "Jevington",
       "mile": 22.2,
@@ -404,7 +545,7 @@ window.RACE_DATA = {
     },
     {
       "checkpoint_id": "crew-02",
-      "sequence": 7,
+      "sequence": 8,
       "type": "Crew",
       "name": "Butts Brow",
       "mile": 23.372,
@@ -595,11 +736,12 @@ window.RACE_DATA = {
       "longitude": 0.23457366773974467,
       "parking_url": "https://www.google.com/maps/dir/?api=1&destination=50.793567%2C0.240117",
       "old_mile": 24.4,
-      "route_mile": 23.372
+      "route_mile": 23.372,
+      "display_number": "03"
     },
     {
       "checkpoint_id": "crew-03",
-      "sequence": 8,
+      "sequence": 9,
       "type": "Crew",
       "name": "East Dean",
       "mile": 26.394,
@@ -730,11 +872,12 @@ window.RACE_DATA = {
       "longitude": 0.2067612,
       "parking_url": "https://www.google.com/maps/dir/?api=1&destination=Horsefield%20Car%20Park%2C%20Village%20Green%20Ln%2C%20East%20Dean%2C%20Eastbourne%20BN20%200DA",
       "old_mile": 27.9,
-      "route_mile": 26.394
+      "route_mile": 26.394,
+      "display_number": "04"
     },
     {
       "checkpoint_id": "aid-east-dean",
-      "sequence": 9,
+      "sequence": 10,
       "type": "Aid",
       "name": "East Dean Village Hall",
       "mile": 26.5,
@@ -774,7 +917,7 @@ window.RACE_DATA = {
     },
     {
       "checkpoint_id": "crew-04",
-      "sequence": 10,
+      "sequence": 11,
       "type": "Crew",
       "name": "Seven Sisters Country Park",
       "mile": 30.862,
@@ -917,11 +1060,12 @@ window.RACE_DATA = {
       "longitude": 0.1542627,
       "parking_url": "https://www.google.com/maps/dir/?api=1&destination=Seven%20Sisters%20Car%20Park%2C%20Litlington%20Rd%2C%20Exceat%2C%20Seaford%20BN25%204AD",
       "old_mile": 32.6,
-      "route_mile": 30.862
+      "route_mile": 30.862,
+      "display_number": "05"
     },
     {
       "checkpoint_id": "aid-litlington",
-      "sequence": 11,
+      "sequence": 12,
       "type": "Aid",
       "name": "Litlington",
       "mile": 32.5,
@@ -957,9 +1101,9 @@ window.RACE_DATA = {
     },
     {
       "checkpoint_id": "crew-05",
-      "sequence": 12,
+      "sequence": 13,
       "type": "Crew",
-      "name": "Bo Peep",
+      "name": "Bo Peep Return",
       "mile": 37.005,
       "cutoff_min": null,
       "what3words": null,
@@ -1106,11 +1250,12 @@ window.RACE_DATA = {
       "longitude": 0.119258,
       "parking_url": "https://www.google.com/maps/dir/?api=1&destination=50.825774%2C0.119258",
       "old_mile": 38.7,
-      "route_mile": 37.005
+      "route_mile": 37.005,
+      "display_number": "06"
     },
     {
       "checkpoint_id": "crew-06",
-      "sequence": 13,
+      "sequence": 14,
       "type": "Crew",
       "name": "Firle Beacon",
       "mile": 38.833,
@@ -1265,11 +1410,12 @@ window.RACE_DATA = {
       "longitude": 0.08344,
       "parking_url": "https://www.google.com/maps/dir/?api=1&destination=50.833589%2C0.08344",
       "old_mile": 40.6,
-      "route_mile": 38.833
+      "route_mile": 38.833,
+      "display_number": "07"
     },
     {
       "checkpoint_id": "aid-southease",
-      "sequence": 14,
+      "sequence": 15,
       "type": "Aid",
       "name": "Southease",
       "mile": 41.7,
@@ -1305,7 +1451,7 @@ window.RACE_DATA = {
     },
     {
       "checkpoint_id": "aid-housedean",
-      "sequence": 15,
+      "sequence": 16,
       "type": "Aid",
       "name": "Housedean Farm",
       "mile": 49,
@@ -1352,13 +1498,13 @@ window.RACE_DATA = {
       "mile": 53,
       "name": "Falmer",
       "checkpoint_id": "aid-falmer",
-      "sequence": 16,
+      "sequence": 17,
       "old_mile": 54.2,
       "route_mile": 54.274
     },
     {
       "checkpoint_id": "crew-07",
-      "sequence": 17,
+      "sequence": 18,
       "type": "Crew",
       "name": "Braypool Snack Van",
       "mile": 58.648,
@@ -1573,11 +1719,12 @@ window.RACE_DATA = {
       "longitude": -0.15196,
       "parking_url": null,
       "old_mile": 59.3,
-      "route_mile": 58.648
+      "route_mile": 58.648,
+      "display_number": "08"
     },
     {
       "checkpoint_id": "crew-08",
-      "sequence": 18,
+      "sequence": 19,
       "type": "Crew",
       "name": "Summer Down Car Park",
       "mile": 61.472,
@@ -1798,11 +1945,12 @@ window.RACE_DATA = {
       "longitude": -0.194252,
       "parking_url": "https://www.google.com/maps/dir/?api=1&destination=50.888247%2C-0.194252",
       "old_mile": 63.3,
-      "route_mile": 61.472
+      "route_mile": 61.472,
+      "display_number": "09"
     },
     {
       "checkpoint_id": "aid-mile-oak",
-      "sequence": 19,
+      "sequence": 20,
       "type": "Aid",
       "name": "Mile Oak",
       "mile": 65.9,
@@ -1838,7 +1986,7 @@ window.RACE_DATA = {
     },
     {
       "checkpoint_id": "crew-09",
-      "sequence": 20,
+      "sequence": 21,
       "type": "Crew",
       "name": "Beeding Hill Car Park",
       "mile": 69.465,
@@ -1993,11 +2141,12 @@ window.RACE_DATA = {
       "longitude": -0.284551,
       "parking_url": "https://www.google.com/maps/dir/?api=1&destination=50.873962%2C-0.284551",
       "old_mile": 70.6,
-      "route_mile": 69.465
+      "route_mile": 69.465,
+      "display_number": "10"
     },
     {
       "checkpoint_id": "crew-10",
-      "sequence": 21,
+      "sequence": 22,
       "type": "Crew",
       "name": "Botolphs Lay-by",
       "mile": 70.245,
@@ -2140,11 +2289,12 @@ window.RACE_DATA = {
       "longitude": -0.299423,
       "parking_url": "https://www.google.com/maps/dir/?api=1&destination=50.871887%2C-0.299423",
       "old_mile": 71.4,
-      "route_mile": 70.245
+      "route_mile": 70.245,
+      "display_number": "11"
     },
     {
       "checkpoint_id": "crew-11",
-      "sequence": 22,
+      "sequence": 23,
       "type": "Crew",
       "name": "Findon",
       "mile": 75.208,
@@ -2347,11 +2497,12 @@ window.RACE_DATA = {
       "longitude": -0.382457,
       "parking_url": "https://www.google.com/maps/dir/?api=1&destination=50.864934%2C-0.382457",
       "old_mile": 77.5,
-      "route_mile": 75.208
+      "route_mile": 75.208,
+      "display_number": "12"
     },
     {
       "checkpoint_id": "aid-findon",
-      "sequence": 23,
+      "sequence": 24,
       "type": "Aid",
       "name": "Findon Village Hall",
       "mile": 76.6,
@@ -2387,7 +2538,7 @@ window.RACE_DATA = {
     },
     {
       "checkpoint_id": "crew-12",
-      "sequence": 24,
+      "sequence": 25,
       "type": "Crew",
       "name": "Bramber",
       "mile": 82.04,
@@ -2524,11 +2675,12 @@ window.RACE_DATA = {
       "longitude": -0.311944,
       "parking_url": "https://www.google.com/maps/dir/?api=1&destination=50.883126%2C-0.311944",
       "old_mile": 83.2,
-      "route_mile": 82.04
+      "route_mile": 82.04,
+      "display_number": "13"
     },
     {
       "checkpoint_id": "crew-13",
-      "sequence": 25,
+      "sequence": 26,
       "type": "Crew",
       "name": "Devil’s Dyke",
       "mile": 88.363,
@@ -2659,11 +2811,12 @@ window.RACE_DATA = {
       "longitude": -0.212162,
       "parking_url": "https://www.google.com/maps/dir/?api=1&destination=50.885444%2C-0.212286",
       "old_mile": 89.3,
-      "route_mile": 88.363
+      "route_mile": 88.363,
+      "display_number": "14"
     },
     {
       "checkpoint_id": "aid-fulking",
-      "sequence": 26,
+      "sequence": 27,
       "type": "Aid",
       "name": "Fulking",
       "mile": 87.4,
@@ -2699,7 +2852,7 @@ window.RACE_DATA = {
     },
     {
       "checkpoint_id": "crew-14",
-      "sequence": 27,
+      "sequence": 28,
       "type": "Crew",
       "name": "Clayton Windmills",
       "mile": 93.201,
@@ -2854,11 +3007,12 @@ window.RACE_DATA = {
       "longitude": -0.148269,
       "parking_url": "https://www.google.com/maps/dir/?api=1&destination=50.905495%2C-0.148269",
       "old_mile": 94.6,
-      "route_mile": 93.201
+      "route_mile": 93.201,
+      "display_number": "15"
     },
     {
       "checkpoint_id": "aid-clayton",
-      "sequence": 28,
+      "sequence": 29,
       "type": "Aid",
       "name": "Clayton Village Hall",
       "mile": 93,
@@ -2894,7 +3048,7 @@ window.RACE_DATA = {
     },
     {
       "checkpoint_id": "crew-15",
-      "sequence": 29,
+      "sequence": 30,
       "type": "Crew",
       "name": "Ditchling Beacon",
       "mile": 95.296,
@@ -3025,11 +3179,12 @@ window.RACE_DATA = {
       "longitude": -0.104979,
       "parking_url": "https://www.google.com/maps/dir/?api=1&destination=50.901021%2C-0.104979",
       "old_mile": 97.6,
-      "route_mile": 95.296
+      "route_mile": 95.296,
+      "display_number": "16"
     },
     {
       "checkpoint_id": "aid-ditchling",
-      "sequence": 30,
+      "sequence": 31,
       "type": "Aid",
       "name": "Ditchling Sports Pavilion",
       "mile": 98.4,
@@ -3065,7 +3220,7 @@ window.RACE_DATA = {
     },
     {
       "checkpoint_id": "finish",
-      "sequence": 31,
+      "sequence": 32,
       "type": "Finish",
       "name": "Plumpton Racecourse – finish",
       "mile": 100.74065,
