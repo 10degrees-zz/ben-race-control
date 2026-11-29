@@ -1,6 +1,6 @@
 window.RACE_DATA = {
-  "version": "2026-11-29.1",
-  "status": "29 November route; official aid miles and cut-offs; provisional GPS distances and ETAs",
+  "version": "2026-11-29.2",
+  "status": "29 November route; corrected venue pins; official aid miles and cut-offs; provisional GPX distances and ETAs",
   "source": "Race Control Data",
   "checkpoints": [
     {
@@ -396,8 +396,11 @@ window.RACE_DATA = {
       "equipment_setup": null,
       "pre_arrival_setup": null,
       "old_mile": 22.2,
-      "route_mile": 22.99,
-      "approximate": true
+      "route_mile": 22.239,
+      "approximate": true,
+      "latitude": 50.792550871375425,
+      "longitude": 0.21562650266472386,
+      "location_note": "Jevington Village Hall, BN26 5QE; building location; entrance approximate."
     },
     {
       "checkpoint_id": "crew-02",
@@ -721,7 +724,7 @@ window.RACE_DATA = {
       ],
       "approximate": false,
       "crew_status": "Planned",
-      "parking": "Horsefield Car Park, Village Green Ln, East Dean, Eastbourne BN20 0DA.",
+      "parking": "Horsefield Car Park, Village Green Ln, East Dean, Eastbourne BN20 0DA. Stay clear of the village hall aid station; use only the permitted crew meeting point.",
       "handover_note": "Use the crew pin and stay clear of the village hall aid station.",
       "latitude": 50.7587608,
       "longitude": 0.2067612,
@@ -763,8 +766,11 @@ window.RACE_DATA = {
       "equipment_setup": null,
       "pre_arrival_setup": null,
       "old_mile": 27.2,
-      "route_mile": 26.857,
-      "approximate": true
+      "route_mile": 26.461,
+      "approximate": true,
+      "latitude": 50.758566,
+      "longitude": 0.205754,
+      "location_note": "East Dean and Friston Village Hall, Village Green Lane, BN20 0DR; postcode-based approximate pin."
     },
     {
       "checkpoint_id": "crew-04",
@@ -1331,7 +1337,11 @@ window.RACE_DATA = {
       "equipment_setup": null,
       "pre_arrival_setup": null,
       "old_mile": 50,
-      "route_mile": 49.997
+      "route_mile": 48.788,
+      "latitude": 50.8668382,
+      "longitude": -0.0561768,
+      "approximate": true,
+      "location_note": "Housedean Farm beside A27; approximate venue pin; no crew anywhere near farm or lay-by."
     },
     {
       "arrival32_min": 1396,
@@ -1350,7 +1360,7 @@ window.RACE_DATA = {
       "checkpoint_id": "crew-07",
       "sequence": 17,
       "type": "Crew",
-      "name": "New crew point",
+      "name": "Braypool Snack Van",
       "mile": 58.648,
       "cutoff_min": null,
       "what3words": null,
@@ -2643,10 +2653,10 @@ window.RACE_DATA = {
       ],
       "approximate": true,
       "crew_status": "Planned",
-      "parking": "Car park at the pin. Existing pin is about 353 m from route; confirm actual walking meeting point.",
-      "handover_note": null,
-      "latitude": 50.885444,
-      "longitude": -0.212286,
+      "parking": "Car park at existing pin. Walk approximately 360 metres south to the route; agree the exact meeting point with Ben.",
+      "handover_note": "Parking and on-course meeting point are separate.",
+      "latitude": 50.882274,
+      "longitude": -0.212162,
       "parking_url": "https://www.google.com/maps/dir/?api=1&destination=50.885444%2C-0.212286",
       "old_mile": 89.3,
       "route_mile": 88.363
