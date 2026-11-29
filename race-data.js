@@ -1,5 +1,5 @@
 window.RACE_DATA = {
-  "version": "2026-11-29.3",
+  "version": "2026-11-29.4",
   "status": "29 November route; corrected venue pins; official aid miles and cut-offs; provisional GPX distances and ETAs",
   "source": "Race Control Data",
   "checkpoints": [
@@ -289,7 +289,8 @@ window.RACE_DATA = {
       "parking_url": "https://www.google.com/maps/dir/?api=1&destination=50.87494764064522%2C0.017498441503114987",
       "old_mile": 8,
       "route_mile": 8.12,
-      "display_number": "01"
+      "display_number": "01",
+      "priority": "Planned"
     },
     {
       "checkpoint_id": "aid-glynde",
@@ -453,7 +454,7 @@ window.RACE_DATA = {
         }
       ],
       "approximate": false,
-      "crew_status": "Planned; organiser permission for meeting location not independently confirmed",
+      "crew_status": "Planned",
       "parking": "Bo Peep Car Park; approximately 1 km walk each way. Allow 15–25 minutes each way.",
       "handover_note": "Use agreed on-route meeting coordinates, not the car park.",
       "latitude": 50.83026314942624,
@@ -461,7 +462,8 @@ window.RACE_DATA = {
       "parking_url": "https://www.google.com/maps/dir/?api=1&destination=50.825774%2C0.119258",
       "old_mile": 38.7,
       "route_mile": 15.781,
-      "display_number": "02"
+      "display_number": "02",
+      "priority": "Planned"
     },
     {
       "checkpoint_id": "aid-alfriston",
@@ -551,7 +553,7 @@ window.RACE_DATA = {
       "mile": 23.372,
       "cutoff_min": null,
       "what3words": null,
-      "planned_use": "Yes",
+      "planned_use": "No",
       "arrival32_min": 789,
       "departure32_min": 804,
       "rice_blocks": 2,
@@ -729,7 +731,7 @@ window.RACE_DATA = {
         }
       ],
       "approximate": true,
-      "crew_status": "Planned; uphill meeting point agreed",
+      "crew_status": "Optional",
       "parking": "Existing Butts Brow car park. Walk uphill to agreed meeting pin; allow extra time.",
       "handover_note": "Portable supplies only; skip if walking access or conditions are unsuitable.",
       "latitude": 50.78707699990167,
@@ -737,7 +739,8 @@ window.RACE_DATA = {
       "parking_url": "https://www.google.com/maps/dir/?api=1&destination=50.793567%2C0.240117",
       "old_mile": 24.4,
       "route_mile": 23.372,
-      "display_number": "03"
+      "display_number": "03",
+      "priority": "Optional"
     },
     {
       "checkpoint_id": "crew-03",
@@ -873,7 +876,8 @@ window.RACE_DATA = {
       "parking_url": "https://www.google.com/maps/dir/?api=1&destination=Horsefield%20Car%20Park%2C%20Village%20Green%20Ln%2C%20East%20Dean%2C%20Eastbourne%20BN20%200DA",
       "old_mile": 27.9,
       "route_mile": 26.394,
-      "display_number": "04"
+      "display_number": "04",
+      "priority": "Planned"
     },
     {
       "checkpoint_id": "aid-east-dean",
@@ -1061,7 +1065,8 @@ window.RACE_DATA = {
       "parking_url": "https://www.google.com/maps/dir/?api=1&destination=Seven%20Sisters%20Car%20Park%2C%20Litlington%20Rd%2C%20Exceat%2C%20Seaford%20BN25%204AD",
       "old_mile": 32.6,
       "route_mile": 30.862,
-      "display_number": "05"
+      "display_number": "05",
+      "priority": "Planned"
     },
     {
       "checkpoint_id": "aid-litlington",
@@ -1107,7 +1112,7 @@ window.RACE_DATA = {
       "mile": 37.005,
       "cutoff_min": null,
       "what3words": null,
-      "planned_use": "Yes",
+      "planned_use": "No",
       "arrival32_min": 1049,
       "departure32_min": 1054,
       "rice_blocks": 1,
@@ -1243,7 +1248,7 @@ window.RACE_DATA = {
         }
       ],
       "approximate": false,
-      "crew_status": "Planned",
+      "crew_status": "Optional",
       "parking": "Bo Peep Car Park, Bopeep Bostal, Lewes BN26 6UJ. Pin is at the car park.",
       "handover_note": null,
       "latitude": 50.825774,
@@ -1251,7 +1256,8 @@ window.RACE_DATA = {
       "parking_url": "https://www.google.com/maps/dir/?api=1&destination=50.825774%2C0.119258",
       "old_mile": 38.7,
       "route_mile": 37.005,
-      "display_number": "06"
+      "display_number": "06",
+      "priority": "Optional"
     },
     {
       "checkpoint_id": "crew-06",
@@ -1411,19 +1417,20 @@ window.RACE_DATA = {
       "parking_url": "https://www.google.com/maps/dir/?api=1&destination=50.833589%2C0.08344",
       "old_mile": 40.6,
       "route_mile": 38.833,
-      "display_number": "07"
+      "display_number": "07",
+      "priority": "Planned"
     },
     {
       "checkpoint_id": "aid-southease",
       "sequence": 15,
       "type": "Aid",
-      "name": "Southease",
+      "name": "Southease – YHA South Downs",
       "mile": 41.7,
       "cutoff_min": 1350,
       "what3words": null,
       "planned_use": "Yes",
-      "arrival32_min": 1157,
-      "departure32_min": 1165,
+      "arrival32_min": 1143,
+      "departure32_min": 1151,
       "rice_blocks": null,
       "soreen_portions": null,
       "potato_portions": null,
@@ -1447,11 +1454,152 @@ window.RACE_DATA = {
       "equipment_setup": null,
       "pre_arrival_setup": null,
       "old_mile": 42.8,
-      "route_mile": 42.662
+      "route_mile": 41.70708,
+      "latitude": 50.83139,
+      "longitude": 0.0337,
+      "approximate": true,
+      "location_note": "Runner only: YHA South Downs, Itford Farm, BN8 6JS. No crew at YHA."
+    },
+    {
+      "checkpoint_id": "crew-southease",
+      "sequence": 16,
+      "type": "Crew",
+      "name": "Southease roadside",
+      "mile": 42.181336,
+      "cutoff_min": null,
+      "what3words": "articulated.tram.chained",
+      "planned_use": "Yes",
+      "arrival32_min": 1160,
+      "departure32_min": 1165,
+      "rice_blocks": null,
+      "soreen_portions": null,
+      "potato_portions": null,
+      "honey_halves": null,
+      "marmite_halves": null,
+      "gels": null,
+      "bag_id": "SOUTH",
+      "meal_water_review": "Portable top-up; allocation to agree",
+      "sweet_tea": null,
+      "soup": null,
+      "noodles": null,
+      "plain_ml": null,
+      "electrolyte_ml": null,
+      "kit_changes": null,
+      "crew_actions": "Portable food, flasks, foot check and encouragement",
+      "welfare_checks": "Feet, warmth, nausea, alertness; check kit as needed",
+      "stop_category": "Quick",
+      "stop_purpose": "Quick portable handover",
+      "optional_nap_min": 0,
+      "nap_guidance": "No planned sleep",
+      "equipment_setup": "Filled flasks, food, compact foot-care kit",
+      "pre_arrival_setup": "No bulky equipment; safe roadside parking only",
+      "crew_tasks": [
+        {
+          "id": "crew-southease-0",
+          "owner": "John",
+          "phase": "Before arrival",
+          "label": "Park safely; confirm permitted access"
+        },
+        {
+          "id": "crew-southease-1",
+          "owner": "Lily",
+          "phase": "Before arrival",
+          "label": "Keep blister dressings, tape, spare socks and warm layer within reach; unpack only if needed"
+        },
+        {
+          "id": "crew-southease-2",
+          "owner": "Harry",
+          "phase": "Before arrival",
+          "label": "Check tracker and ETA; prepare labelled food and flasks"
+        },
+        {
+          "id": "crew-southease-3",
+          "owner": "Harry",
+          "phase": "Before arrival",
+          "label": "Retrieve numbered food bag and check contents against station allocation"
+        },
+        {
+          "id": "crew-southease-4",
+          "owner": "Harry",
+          "phase": "Before arrival",
+          "label": "Fill and label plain water and electrolyte flasks"
+        },
+        {
+          "id": "crew-southease-5",
+          "owner": "John",
+          "phase": "Before arrival",
+          "label": "Open rubbish bag and place within reach"
+        },
+        {
+          "id": "crew-southease-6",
+          "owner": "Harry",
+          "phase": "Before arrival",
+          "label": "Open tracker on phone and confirm latest position"
+        },
+        {
+          "id": "crew-southease-7",
+          "owner": "Harry",
+          "phase": "During stop",
+          "label": "Record actual arrival; offer agreed food; collect empty flasks and hand over filled ones"
+        },
+        {
+          "id": "crew-southease-8",
+          "owner": "Lily",
+          "phase": "During stop",
+          "label": "Ask Ben about cold, foot pain, nausea and dizziness; check alertness and ability to respond normally"
+        },
+        {
+          "id": "crew-southease-9",
+          "owner": "Lily",
+          "phase": "Before Ben departs",
+          "label": "Confirm Ben is warm enough, alert and able to continue safely; check any removed mandatory items are back in vest; seek medical help if concerned"
+        },
+        {
+          "id": "crew-southease-10",
+          "owner": "Harry",
+          "phase": "Before Ben departs",
+          "label": "Confirm next meeting point and cut-off margin"
+        },
+        {
+          "id": "crew-southease-11",
+          "owner": "Harry",
+          "phase": "After Ben departs",
+          "label": "Record actual departure and update ETA"
+        },
+        {
+          "id": "crew-southease-12",
+          "owner": "Lily",
+          "phase": "Before crew departs",
+          "label": "Return dressings, tape, scissors and towel to foot-care box; bag wet clothing separately"
+        },
+        {
+          "id": "crew-southease-13",
+          "owner": "John",
+          "phase": "Before crew departs",
+          "label": "Recover equipment, collect waste and physically check site and vehicle"
+        },
+        {
+          "id": "crew-southease-14",
+          "owner": "Harry",
+          "phase": "Before crew departs",
+          "label": "Open next crew pin and confirm route before driver sets off"
+        }
+      ],
+      "approximate": false,
+      "crew_status": "Planned; safe roadside parking required",
+      "parking": "Limited roadside parking only where lawful and safe; do not use YHA aid station. If unavailable proceed to Braypool.",
+      "handover_note": "Separate from YHA aid station; skip if no safe parking.",
+      "latitude": 50.83012751654368,
+      "longitude": 0.02481852200928832,
+      "parking_url": "https://www.google.com/maps/dir/?api=1&destination=50.83012751654368%2C0.02481852200928832",
+      "old_mile": 38.7,
+      "route_mile": 42.181336,
+      "display_number": "08",
+      "priority": "Planned"
     },
     {
       "checkpoint_id": "aid-housedean",
-      "sequence": 16,
+      "sequence": 17,
       "type": "Aid",
       "name": "Housedean Farm",
       "mile": 49,
@@ -1498,13 +1646,13 @@ window.RACE_DATA = {
       "mile": 53,
       "name": "Falmer",
       "checkpoint_id": "aid-falmer",
-      "sequence": 17,
+      "sequence": 18,
       "old_mile": 54.2,
       "route_mile": 54.274
     },
     {
       "checkpoint_id": "crew-07",
-      "sequence": 18,
+      "sequence": 19,
       "type": "Crew",
       "name": "Braypool Snack Van",
       "mile": 58.648,
@@ -1520,7 +1668,7 @@ window.RACE_DATA = {
       "marmite_halves": 0,
       "gels": 1,
       "bag_id": "07",
-      "meal_water_review": "Quick food and flask top-up for the 4-mile leg to Point 08.",
+      "meal_water_review": "Hot food and drinks; full recovery if needed",
       "sweet_tea": null,
       "soup": null,
       "noodles": null,
@@ -1529,12 +1677,12 @@ window.RACE_DATA = {
       "kit_changes": null,
       "crew_actions": "Quick food and flask top-up for the 4-mile leg to Point 08.",
       "welfare_checks": "Feet, warmth, nausea, alertness; check kit as needed",
-      "stop_category": "Quick",
-      "stop_purpose": "Food and flask top-up before Point 08",
+      "stop_category": "Major",
+      "stop_purpose": "Night-time major recovery",
       "optional_nap_min": 0,
       "nap_guidance": "No planned sleep",
-      "equipment_setup": null,
-      "pre_arrival_setup": "Have bag 07 and filled flasks ready at the meeting point.",
+      "equipment_setup": "Recliner, sleeping bag, hot food/drinks, dry layers, foot-care kit, filled flasks",
+      "pre_arrival_setup": "Prepare recliner, sleeping bag, hot food, spare clothing and foot-care kit",
       "crew_tasks": [
         {
           "id": "crew-07-0",
@@ -1712,19 +1860,20 @@ window.RACE_DATA = {
         }
       ],
       "approximate": true,
-      "crew_status": "Confirmed",
-      "parking": "Use the meeting pin for Point 07. A separate parking destination has not been recorded.",
+      "crew_status": "Planned",
+      "parking": "Car park at meeting pin; safe access and space to be checked.",
       "handover_note": "Confirmed crew stop at approximate GPX mileage. Point 08 is the fallback if this stop becomes unavailable.",
       "latitude": 50.87025,
       "longitude": -0.15196,
-      "parking_url": null,
+      "parking_url": "https://www.google.com/maps/dir/?api=1&destination=50.87025%2C-0.15196",
       "old_mile": 59.3,
       "route_mile": 58.648,
-      "display_number": "08"
+      "display_number": "09",
+      "priority": "Planned"
     },
     {
       "checkpoint_id": "crew-08",
-      "sequence": 19,
+      "sequence": 20,
       "type": "Crew",
       "name": "Summer Down Car Park",
       "mile": 61.472,
@@ -1750,7 +1899,7 @@ window.RACE_DATA = {
       "crew_actions": "Overnight meal and stock review. Keep reserve supplies available if Point 07 is missed.",
       "welfare_checks": "Feet, warmth, nausea, alertness; check kit as needed",
       "stop_category": "Major",
-      "stop_purpose": "Overnight recovery; hot food, warmth, assess nap need",
+      "stop_purpose": "Flexible overnight recovery; parking capacity limited",
       "optional_nap_min": 20,
       "nap_guidance": "Optional additional 10–20 min supervised nap, one shared contingency; warm permitted shelter, assess alertness; not compulsory",
       "equipment_setup": "Labelled food bag; filled spare flasks; waste bag; phone/tracker; Reclining chair; folding table; blanket or sleeping bag; waterproof mat; foot-care kit; dry socks and layers; insulated mug and utensils; prepared food and hot drink; timer; permitted sheltered rest space; Crew head torches or lantern; reflective clothing",
@@ -1946,11 +2095,12 @@ window.RACE_DATA = {
       "parking_url": "https://www.google.com/maps/dir/?api=1&destination=50.888247%2C-0.194252",
       "old_mile": 63.3,
       "route_mile": 61.472,
-      "display_number": "09"
+      "display_number": "10",
+      "priority": "Planned"
     },
     {
       "checkpoint_id": "aid-mile-oak",
-      "sequence": 20,
+      "sequence": 21,
       "type": "Aid",
       "name": "Mile Oak",
       "mile": 65.9,
@@ -1986,7 +2136,7 @@ window.RACE_DATA = {
     },
     {
       "checkpoint_id": "crew-09",
-      "sequence": 21,
+      "sequence": 22,
       "type": "Crew",
       "name": "Beeding Hill Car Park",
       "mile": 69.465,
@@ -2142,11 +2292,12 @@ window.RACE_DATA = {
       "parking_url": "https://www.google.com/maps/dir/?api=1&destination=50.873962%2C-0.284551",
       "old_mile": 70.6,
       "route_mile": 69.465,
-      "display_number": "10"
+      "display_number": "11",
+      "priority": "Planned"
     },
     {
       "checkpoint_id": "crew-10",
-      "sequence": 22,
+      "sequence": 23,
       "type": "Crew",
       "name": "Botolphs Lay-by",
       "mile": 70.245,
@@ -2290,11 +2441,12 @@ window.RACE_DATA = {
       "parking_url": "https://www.google.com/maps/dir/?api=1&destination=50.871887%2C-0.299423",
       "old_mile": 71.4,
       "route_mile": 70.245,
-      "display_number": "11"
+      "display_number": "12",
+      "priority": "Reserve"
     },
     {
       "checkpoint_id": "crew-11",
-      "sequence": 23,
+      "sequence": 24,
       "type": "Crew",
       "name": "Findon",
       "mile": 75.208,
@@ -2498,11 +2650,12 @@ window.RACE_DATA = {
       "parking_url": "https://www.google.com/maps/dir/?api=1&destination=50.864934%2C-0.382457",
       "old_mile": 77.5,
       "route_mile": 75.208,
-      "display_number": "12"
+      "display_number": "13",
+      "priority": "Planned"
     },
     {
       "checkpoint_id": "aid-findon",
-      "sequence": 24,
+      "sequence": 25,
       "type": "Aid",
       "name": "Findon Village Hall",
       "mile": 76.6,
@@ -2538,13 +2691,13 @@ window.RACE_DATA = {
     },
     {
       "checkpoint_id": "crew-12",
-      "sequence": 25,
+      "sequence": 26,
       "type": "Crew",
       "name": "Bramber",
       "mile": 82.04,
       "cutoff_min": null,
       "what3words": null,
-      "planned_use": "No",
+      "planned_use": "Yes",
       "arrival32_min": 1999,
       "departure32_min": 2004,
       "rice_blocks": 4,
@@ -2668,7 +2821,7 @@ window.RACE_DATA = {
         }
       ],
       "approximate": false,
-      "crew_status": "Parking permission pending",
+      "crew_status": "Planned; parking permission pending",
       "parking": "Hotel car park at the pin. Public toilets nearby. Confirm parking permission before relying on it.",
       "handover_note": "If parking access cannot be confirmed, use the next planned stop.",
       "latitude": 50.883126,
@@ -2676,11 +2829,12 @@ window.RACE_DATA = {
       "parking_url": "https://www.google.com/maps/dir/?api=1&destination=50.883126%2C-0.311944",
       "old_mile": 83.2,
       "route_mile": 82.04,
-      "display_number": "13"
+      "display_number": "14",
+      "priority": "Planned"
     },
     {
       "checkpoint_id": "crew-13",
-      "sequence": 26,
+      "sequence": 27,
       "type": "Crew",
       "name": "Devil’s Dyke",
       "mile": 88.363,
@@ -2812,11 +2966,12 @@ window.RACE_DATA = {
       "parking_url": "https://www.google.com/maps/dir/?api=1&destination=50.885444%2C-0.212286",
       "old_mile": 89.3,
       "route_mile": 88.363,
-      "display_number": "14"
+      "display_number": "15",
+      "priority": "Planned"
     },
     {
       "checkpoint_id": "aid-fulking",
-      "sequence": 27,
+      "sequence": 28,
       "type": "Aid",
       "name": "Fulking",
       "mile": 87.4,
@@ -2852,7 +3007,7 @@ window.RACE_DATA = {
     },
     {
       "checkpoint_id": "crew-14",
-      "sequence": 28,
+      "sequence": 29,
       "type": "Crew",
       "name": "Clayton Windmills",
       "mile": 93.201,
@@ -3008,11 +3163,12 @@ window.RACE_DATA = {
       "parking_url": "https://www.google.com/maps/dir/?api=1&destination=50.905495%2C-0.148269",
       "old_mile": 94.6,
       "route_mile": 93.201,
-      "display_number": "15"
+      "display_number": "16",
+      "priority": "Planned"
     },
     {
       "checkpoint_id": "aid-clayton",
-      "sequence": 29,
+      "sequence": 30,
       "type": "Aid",
       "name": "Clayton Village Hall",
       "mile": 93,
@@ -3048,13 +3204,13 @@ window.RACE_DATA = {
     },
     {
       "checkpoint_id": "crew-15",
-      "sequence": 30,
+      "sequence": 31,
       "type": "Crew",
       "name": "Ditchling Beacon",
       "mile": 95.296,
       "cutoff_min": null,
       "what3words": null,
-      "planned_use": "Yes",
+      "planned_use": "No",
       "arrival32_min": 2277,
       "departure32_min": 2280,
       "rice_blocks": 2,
@@ -3172,7 +3328,7 @@ window.RACE_DATA = {
         }
       ],
       "approximate": false,
-      "crew_status": "Final",
+      "crew_status": "Optional",
       "parking": "Car park at the pin. This is the final crew stop.",
       "handover_note": "Final crew stop at Ditchling Beacon car park. Ben continues to the finish.",
       "latitude": 50.901021,
@@ -3180,11 +3336,12 @@ window.RACE_DATA = {
       "parking_url": "https://www.google.com/maps/dir/?api=1&destination=50.901021%2C-0.104979",
       "old_mile": 97.6,
       "route_mile": 95.296,
-      "display_number": "16"
+      "display_number": "17",
+      "priority": "Optional"
     },
     {
       "checkpoint_id": "aid-ditchling",
-      "sequence": 31,
+      "sequence": 32,
       "type": "Aid",
       "name": "Ditchling Sports Pavilion",
       "mile": 98.4,
@@ -3220,7 +3377,7 @@ window.RACE_DATA = {
     },
     {
       "checkpoint_id": "finish",
-      "sequence": 32,
+      "sequence": 33,
       "type": "Finish",
       "name": "Plumpton Racecourse – finish",
       "mile": 100.74065,
