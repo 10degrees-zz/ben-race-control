@@ -1,6 +1,6 @@
 window.RACE_DATA = {
   "version": "2026-11-29.1",
-  "status": "Revised GPX mileage; official aid miles/cut-offs; provisional ETAs and meeting points",
+  "status": "29 November route; official aid miles and cut-offs; provisional GPS distances and ETAs",
   "source": "Race Control Data",
   "checkpoints": [
     {
@@ -403,7 +403,7 @@ window.RACE_DATA = {
       "sequence": 7,
       "type": "Crew",
       "name": "Butts Brow",
-      "mile": 23.327,
+      "mile": 23.372,
       "cutoff_min": null,
       "what3words": null,
       "planned_use": "Yes",
@@ -426,7 +426,7 @@ window.RACE_DATA = {
       "crew_actions": "Lunch; water purchase review; collect waste; verify next ETA.",
       "welfare_checks": "Feet, warmth, nausea, alertness; check kit as needed",
       "stop_category": "Major",
-      "stop_purpose": "Lunch; seated recovery and foot check",
+      "stop_purpose": "Lunch and portable foot check",
       "optional_nap_min": 0,
       "nap_guidance": "No planned sleep",
       "equipment_setup": "Labelled food bag; filled spare flasks; waste bag; phone/tracker; portable foot-care kit and dry socks",
@@ -584,14 +584,14 @@ window.RACE_DATA = {
         }
       ],
       "approximate": true,
-      "crew_status": "Planned; uphill meeting point to confirm",
-      "parking": "Car park at the pin, per map check. Organiser confirms crew must walk uphill to the revised route. Exact meeting point and walking access to confirm.",
-      "handover_note": "Approximate route mileage; car park is not the meeting point. Portable supplies only; skip if access or conditions are unsuitable.",
-      "latitude": 50.793567,
-      "longitude": 0.240117,
+      "crew_status": "Planned; uphill meeting point agreed",
+      "parking": "Existing Butts Brow car park. Walk uphill to agreed meeting pin; allow extra time.",
+      "handover_note": "Portable supplies only; skip if walking access or conditions are unsuitable.",
+      "latitude": 50.78707699990167,
+      "longitude": 0.23457366773974467,
       "parking_url": "https://www.google.com/maps/dir/?api=1&destination=50.793567%2C0.240117",
       "old_mile": 24.4,
-      "route_mile": 23.327
+      "route_mile": 23.372
     },
     {
       "checkpoint_id": "crew-03",
@@ -3056,7 +3056,7 @@ window.RACE_DATA = {
       "sequence": 31,
       "type": "Finish",
       "name": "Plumpton Racecourse – finish",
-      "mile": 100.95,
+      "mile": 100.74065,
       "cutoff_min": 2520,
       "what3words": null,
       "planned_use": "Yes",
@@ -3165,7 +3165,7 @@ window.RACE_DATA = {
         }
       ],
       "old_mile": 102,
-      "route_mile": 100.95
+      "route_mile": 100.74065
     }
   ],
   "preparation": {
