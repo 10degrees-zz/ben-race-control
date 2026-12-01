@@ -1,5 +1,5 @@
 window.RACE_DATA = {
-  "version": "2026-11-29.5",
+  "version": "2026-12-01.1",
   "status": "29 November route; corrected venue pins; official aid miles and cut-offs; provisional GPX distances and ETAs",
   "source": "Race Control Data",
   "checkpoints": [
@@ -290,7 +290,11 @@ window.RACE_DATA = {
       "old_mile": 8,
       "route_mile": 8.12,
       "display_number": "01",
-      "priority": "Planned"
+      "priority": "Planned",
+      "parking_walk_mi": 0.06,
+      "parking_walk_min": 3,
+      "recovery_access": "Portable support",
+      "parking_walk_note": "Straight-line separation about 82 m; walking route unverified."
     },
     {
       "checkpoint_id": "aid-glynde",
@@ -463,7 +467,11 @@ window.RACE_DATA = {
       "old_mile": 38.7,
       "route_mile": 15.781,
       "display_number": "02",
-      "priority": "Planned"
+      "priority": "Planned",
+      "parking_walk_mi": 0.62,
+      "parking_walk_min": 25,
+      "recovery_access": "Portable support",
+      "parking_walk_note": "About 1 km each way; allow 15–25 minutes."
     },
     {
       "checkpoint_id": "aid-alfriston",
@@ -740,7 +748,11 @@ window.RACE_DATA = {
       "old_mile": 24.4,
       "route_mile": 23.372,
       "display_number": "03",
-      "priority": "Optional"
+      "priority": "Optional",
+      "parking_walk_mi": 0.55,
+      "parking_walk_min": 25,
+      "recovery_access": "Portable support",
+      "parking_walk_note": "Straight-line separation about 820 m; uphill walking route may be longer."
     },
     {
       "checkpoint_id": "crew-03",
@@ -877,7 +889,11 @@ window.RACE_DATA = {
       "old_mile": 27.9,
       "route_mile": 26.394,
       "display_number": "04",
-      "priority": "Planned"
+      "priority": "Planned",
+      "parking_walk_mi": null,
+      "parking_walk_min": null,
+      "recovery_access": "Access to confirm",
+      "parking_walk_note": "Horsefield car park to meeting pin walking distance not verified."
     },
     {
       "checkpoint_id": "aid-east-dean",
@@ -1066,7 +1082,11 @@ window.RACE_DATA = {
       "old_mile": 32.6,
       "route_mile": 30.862,
       "display_number": "05",
-      "priority": "Planned"
+      "priority": "Planned",
+      "parking_walk_mi": null,
+      "parking_walk_min": null,
+      "recovery_access": "Access to confirm",
+      "parking_walk_note": "Named car park; exact walking distance not verified."
     },
     {
       "checkpoint_id": "aid-litlington",
@@ -1257,7 +1277,11 @@ window.RACE_DATA = {
       "old_mile": 38.7,
       "route_mile": 37.005,
       "display_number": "06",
-      "priority": "Optional"
+      "priority": "Optional",
+      "parking_walk_mi": 0,
+      "parking_walk_min": 0,
+      "recovery_access": "Vehicle-side recovery",
+      "parking_walk_note": "Parking at meeting pin, subject to space."
     },
     {
       "checkpoint_id": "crew-06",
@@ -1418,7 +1442,11 @@ window.RACE_DATA = {
       "old_mile": 40.6,
       "route_mile": 38.833,
       "display_number": "07",
-      "priority": "Planned"
+      "priority": "Planned",
+      "parking_walk_mi": 0,
+      "parking_walk_min": 0,
+      "recovery_access": "Vehicle-side recovery",
+      "parking_walk_note": "Parking at meeting pin, subject to space."
     },
     {
       "checkpoint_id": "aid-southease",
@@ -1595,7 +1623,11 @@ window.RACE_DATA = {
       "old_mile": 38.7,
       "route_mile": 42.181336,
       "display_number": "08",
-      "priority": "Planned"
+      "priority": "Planned",
+      "parking_walk_mi": 0,
+      "parking_walk_min": 0,
+      "recovery_access": "Limited roadside support",
+      "parking_walk_note": "Parking near meeting pin if lawful and safe; actual walk may vary. No bulky setup."
     },
     {
       "checkpoint_id": "aid-housedean",
@@ -1869,7 +1901,11 @@ window.RACE_DATA = {
       "old_mile": 59.3,
       "route_mile": 58.648,
       "display_number": "09",
-      "priority": "Planned"
+      "priority": "Planned",
+      "parking_walk_mi": 0,
+      "parking_walk_min": 0,
+      "recovery_access": "Vehicle-side recovery",
+      "parking_walk_note": "Parking at meeting pin; space and safe access required."
     },
     {
       "checkpoint_id": "crew-08",
@@ -2096,7 +2132,11 @@ window.RACE_DATA = {
       "old_mile": 63.3,
       "route_mile": 61.472,
       "display_number": "10",
-      "priority": "Planned"
+      "priority": "Planned",
+      "parking_walk_mi": 0,
+      "parking_walk_min": 0,
+      "recovery_access": "Vehicle-side recovery",
+      "parking_walk_note": "Parking at meeting pin; limited capacity."
     },
     {
       "checkpoint_id": "aid-mile-oak",
@@ -2293,7 +2333,11 @@ window.RACE_DATA = {
       "old_mile": 70.6,
       "route_mile": 69.465,
       "display_number": "11",
-      "priority": "Planned"
+      "priority": "Planned",
+      "parking_walk_mi": 0,
+      "parking_walk_min": 0,
+      "recovery_access": "Vehicle-side recovery",
+      "parking_walk_note": "Parking at meeting pin, subject to space."
     },
     {
       "checkpoint_id": "crew-10",
@@ -2442,7 +2486,11 @@ window.RACE_DATA = {
       "old_mile": 71.4,
       "route_mile": 70.245,
       "display_number": "12",
-      "priority": "Reserve"
+      "priority": "Reserve",
+      "parking_walk_mi": 0,
+      "parking_walk_min": 0,
+      "recovery_access": "Limited roadside support",
+      "parking_walk_note": "Lay-by; only if activated and safe."
     },
     {
       "checkpoint_id": "crew-11",
@@ -2651,7 +2699,11 @@ window.RACE_DATA = {
       "old_mile": 77.5,
       "route_mile": 75.208,
       "display_number": "13",
-      "priority": "Planned"
+      "priority": "Planned",
+      "parking_walk_mi": 0,
+      "parking_walk_min": 0,
+      "recovery_access": "Vehicle-side recovery",
+      "parking_walk_note": "Very small car park; if full move on."
     },
     {
       "checkpoint_id": "aid-findon",
@@ -2830,7 +2882,11 @@ window.RACE_DATA = {
       "old_mile": 83.2,
       "route_mile": 82.04,
       "display_number": "14",
-      "priority": "Planned"
+      "priority": "Planned",
+      "parking_walk_mi": 0,
+      "parking_walk_min": 0,
+      "recovery_access": "Vehicle-side recovery",
+      "parking_walk_note": "Hotel parking permission must be confirmed."
     },
     {
       "checkpoint_id": "crew-13",
@@ -2967,7 +3023,11 @@ window.RACE_DATA = {
       "old_mile": 89.3,
       "route_mile": 88.363,
       "display_number": "15",
-      "priority": "Planned"
+      "priority": "Planned",
+      "parking_walk_mi": 0.23,
+      "parking_walk_min": 10,
+      "recovery_access": "Portable support",
+      "parking_walk_note": "Approximately 360–400 m each way."
     },
     {
       "checkpoint_id": "aid-fulking",
@@ -3164,7 +3224,11 @@ window.RACE_DATA = {
       "old_mile": 94.6,
       "route_mile": 93.201,
       "display_number": "16",
-      "priority": "Planned"
+      "priority": "Planned",
+      "parking_walk_mi": 0,
+      "parking_walk_min": 0,
+      "recovery_access": "Vehicle-side recovery",
+      "parking_walk_note": "Car park at meeting pin; route approximately 36 m away; agree exact meeting."
     },
     {
       "checkpoint_id": "aid-clayton",
@@ -3337,7 +3401,11 @@ window.RACE_DATA = {
       "old_mile": 97.6,
       "route_mile": 95.296,
       "display_number": "17",
-      "priority": "Optional"
+      "priority": "Optional",
+      "parking_walk_mi": 0,
+      "parking_walk_min": 0,
+      "recovery_access": "Vehicle-side recovery",
+      "parking_walk_note": "Car park at meeting pin; subject to space."
     },
     {
       "checkpoint_id": "aid-ditchling",
