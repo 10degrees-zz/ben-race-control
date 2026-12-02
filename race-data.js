@@ -1,5 +1,5 @@
 window.RACE_DATA = {
-  "version": "2026-12-02.1",
+  "version": "2026-12-02.2",
   "status": "29 November route; corrected venue pins; official aid miles and cut-offs; provisional GPX distances and ETAs",
   "source": "Race Control Data",
   "checkpoints": [
@@ -20,7 +20,7 @@ window.RACE_DATA = {
       "honey_halves": 1,
       "marmite_halves": 0,
       "gels": 2,
-      "bag_id": "START",
+      "bag_id": "01",
       "meal_water_review": "Runner-only service or HQ; offer food according to tolerance; check vest stock and replenish for next agreed meeting.",
       "sweet_tea": null,
       "soup": null,
@@ -118,7 +118,8 @@ window.RACE_DATA = {
       ],
       "old_mile": 0,
       "route_mile": 0,
-      "jam_halves": 0
+      "jam_halves": 0,
+      "previous_bag_id": "START"
     },
     {
       "checkpoint_id": "aid-offham",
@@ -173,7 +174,7 @@ window.RACE_DATA = {
       "honey_halves": 0,
       "marmite_halves": 1,
       "gels": 1,
-      "bag_id": "01",
+      "bag_id": "02",
       "meal_water_review": "Morning top-up; offer food according to tolerance; check vest stock and replenish for next agreed meeting.",
       "sweet_tea": null,
       "soup": null,
@@ -296,7 +297,8 @@ window.RACE_DATA = {
       "parking_walk_min": 3,
       "recovery_access": "Short walk to race route",
       "parking_walk_note": "About 82 m straight-line from car park to meeting pin; actual walk may be longer.",
-      "jam_halves": 1
+      "jam_halves": 1,
+      "previous_bag_id": "01"
     },
     {
       "checkpoint_id": "aid-glynde",
@@ -351,7 +353,7 @@ window.RACE_DATA = {
       "honey_halves": 1,
       "marmite_halves": 0,
       "gels": 2,
-      "bag_id": "OUT",
+      "bag_id": "03",
       "meal_water_review": "Early welfare and foot check; offer food according to tolerance; check vest stock and replenish for next agreed meeting.",
       "sweet_tea": null,
       "soup": null,
@@ -474,7 +476,8 @@ window.RACE_DATA = {
       "parking_walk_min": 25,
       "recovery_access": "Walk required to race route",
       "parking_walk_note": "Approx. 1 km each way; allow 15–25 min.",
-      "jam_halves": 0
+      "jam_halves": 0,
+      "previous_bag_id": "OUT"
     },
     {
       "checkpoint_id": "aid-alfriston",
@@ -573,7 +576,7 @@ window.RACE_DATA = {
       "honey_halves": 0,
       "marmite_halves": 0,
       "gels": 1,
-      "bag_id": "02",
+      "bag_id": "04",
       "meal_water_review": "Lunch and portable foot check; offer food according to tolerance; check vest stock and replenish for next agreed meeting.",
       "sweet_tea": null,
       "soup": null,
@@ -756,7 +759,8 @@ window.RACE_DATA = {
       "parking_walk_min": 25,
       "recovery_access": "Walk required to race route",
       "parking_walk_note": "Approx. 0.55 mi estimate; uphill, actual route may be longer.",
-      "jam_halves": 0
+      "jam_halves": 0,
+      "previous_bag_id": "02"
     },
     {
       "checkpoint_id": "crew-03",
@@ -775,7 +779,7 @@ window.RACE_DATA = {
       "honey_halves": 0,
       "marmite_halves": 0,
       "gels": 1,
-      "bag_id": "03",
+      "bag_id": "05",
       "meal_water_review": "Quick handover; offer food according to tolerance; check vest stock and replenish for next agreed meeting.",
       "sweet_tea": null,
       "soup": null,
@@ -898,7 +902,8 @@ window.RACE_DATA = {
       "parking_walk_min": null,
       "recovery_access": "Parking-to-route distance to confirm",
       "parking_walk_note": "Horsefield public car park, Gilberts Drive, BN20 0DJ. Meeting pin 4 m from GPX; car park-to-meeting walk not independently measured. Stay clear of village hall aid station.",
-      "jam_halves": 1
+      "jam_halves": 1,
+      "previous_bag_id": "03"
     },
     {
       "checkpoint_id": "aid-east-dean",
@@ -957,7 +962,7 @@ window.RACE_DATA = {
       "honey_halves": 1,
       "marmite_halves": 1,
       "gels": 2,
-      "bag_id": "04",
+      "bag_id": "06",
       "meal_water_review": "Water stock and lights; offer food according to tolerance; check vest stock and replenish for next agreed meeting.",
       "sweet_tea": null,
       "soup": null,
@@ -1092,7 +1097,8 @@ window.RACE_DATA = {
       "parking_walk_min": null,
       "recovery_access": "Parking-to-route distance to confirm",
       "parking_walk_note": "Two Exceat car parks; meeting pin 4 m from GPX. North car park reference about 111 m straight-line from meeting pin; actual walking route and chosen parking not confirmed.",
-      "jam_halves": 0
+      "jam_halves": 0,
+      "previous_bag_id": "04"
     },
     {
       "checkpoint_id": "aid-litlington",
@@ -1147,7 +1153,7 @@ window.RACE_DATA = {
       "honey_halves": 0,
       "marmite_halves": 0,
       "gels": 0,
-      "bag_id": "05",
+      "bag_id": "07",
       "meal_water_review": "Early dinner option; snack; offer food according to tolerance; check vest stock and replenish for next agreed meeting.",
       "sweet_tea": null,
       "soup": null,
@@ -1288,7 +1294,8 @@ window.RACE_DATA = {
       "parking_walk_min": 0,
       "recovery_access": "Parking on or immediately beside race route",
       "parking_walk_note": "Parking at agreed meeting pin, subject to space.",
-      "jam_halves": 1
+      "jam_halves": 1,
+      "previous_bag_id": "05"
     },
     {
       "checkpoint_id": "crew-06",
@@ -1307,7 +1314,7 @@ window.RACE_DATA = {
       "honey_halves": 0,
       "marmite_halves": 1,
       "gels": 1,
-      "bag_id": "06",
+      "bag_id": "08",
       "meal_water_review": "15-minute evening recovery: hot food, feet, dry layers and headtorch check; offer food according to tolerance; check vest stock and replenish for next agreed meeting.",
       "sweet_tea": null,
       "soup": null,
@@ -1454,7 +1461,8 @@ window.RACE_DATA = {
       "parking_walk_min": 0,
       "recovery_access": "Parking on or immediately beside race route",
       "parking_walk_note": "Parking at agreed meeting pin, subject to space.",
-      "jam_halves": 0
+      "jam_halves": 0,
+      "previous_bag_id": "06"
     },
     {
       "checkpoint_id": "aid-southease",
@@ -1513,7 +1521,7 @@ window.RACE_DATA = {
       "honey_halves": 2,
       "marmite_halves": 1,
       "gels": 5,
-      "bag_id": "SOUTH",
+      "bag_id": "09",
       "meal_water_review": "Quick portable handover; offer food according to tolerance; check vest stock and replenish for next agreed meeting.",
       "sweet_tea": null,
       "soup": null,
@@ -1636,7 +1644,8 @@ window.RACE_DATA = {
       "parking_walk_min": null,
       "recovery_access": "Limited roadside parking",
       "parking_walk_note": "Actual walk depends on lawful roadside space. No bulky setup; no crew at YHA.",
-      "jam_halves": 2
+      "jam_halves": 2,
+      "previous_bag_id": "SOUTH"
     },
     {
       "checkpoint_id": "aid-housedean",
@@ -1708,7 +1717,7 @@ window.RACE_DATA = {
       "honey_halves": 1,
       "marmite_halves": 0,
       "gels": 1,
-      "bag_id": "07",
+      "bag_id": "10",
       "meal_water_review": "25-minute principal overnight recovery; offer food according to tolerance; check vest stock and replenish for next agreed meeting.",
       "sweet_tea": null,
       "soup": null,
@@ -1915,7 +1924,8 @@ window.RACE_DATA = {
       "parking_walk_min": 0,
       "recovery_access": "Parking on or immediately beside race route",
       "parking_walk_note": "Parking at meeting pin; check available space.",
-      "jam_halves": 0
+      "jam_halves": 0,
+      "previous_bag_id": "07"
     },
     {
       "checkpoint_id": "crew-08",
@@ -1934,7 +1944,7 @@ window.RACE_DATA = {
       "honey_halves": 1,
       "marmite_halves": 1,
       "gels": 3,
-      "bag_id": "08",
+      "bag_id": "11",
       "meal_water_review": "5-minute welfare and top-up check; extend only if necessary; offer food according to tolerance; check vest stock and replenish for next agreed meeting.",
       "sweet_tea": null,
       "soup": null,
@@ -2111,7 +2121,8 @@ window.RACE_DATA = {
       "parking_walk_min": 0,
       "recovery_access": "Parking on or immediately beside race route",
       "parking_walk_note": "Parking at meeting pin; limited capacity.",
-      "jam_halves": 1
+      "jam_halves": 1,
+      "previous_bag_id": "08"
     },
     {
       "checkpoint_id": "aid-mile-oak",
@@ -2166,7 +2177,7 @@ window.RACE_DATA = {
       "honey_halves": 0,
       "marmite_halves": 0,
       "gels": 0,
-      "bag_id": "09",
+      "bag_id": "12",
       "meal_water_review": "Alertness check; assess nap need; offer food according to tolerance; check vest stock and replenish for next agreed meeting.",
       "sweet_tea": null,
       "soup": null,
@@ -2313,7 +2324,8 @@ window.RACE_DATA = {
       "parking_walk_min": 0,
       "recovery_access": "Parking on or immediately beside race route",
       "parking_walk_note": "Parking at meeting pin, about 22 m from GPX; agree exact spot.",
-      "jam_halves": 0
+      "jam_halves": 0,
+      "previous_bag_id": "09"
     },
     {
       "checkpoint_id": "crew-10",
@@ -2332,7 +2344,7 @@ window.RACE_DATA = {
       "honey_halves": 1,
       "marmite_halves": 0,
       "gels": 1,
-      "bag_id": "10",
+      "bag_id": "13",
       "meal_water_review": "Quick handover; alertness check; offer food according to tolerance; check vest stock and replenish for next agreed meeting.",
       "sweet_tea": null,
       "soup": null,
@@ -2467,7 +2479,8 @@ window.RACE_DATA = {
       "parking_walk_min": null,
       "recovery_access": "Limited roadside parking",
       "parking_walk_note": "Lay-by at meeting pin; actual walk depends on safe space.",
-      "jam_halves": 0
+      "jam_halves": 0,
+      "previous_bag_id": "10"
     },
     {
       "checkpoint_id": "crew-11",
@@ -2486,7 +2499,7 @@ window.RACE_DATA = {
       "honey_halves": 1,
       "marmite_halves": 1,
       "gels": 2,
-      "bag_id": "11",
+      "bag_id": "14",
       "meal_water_review": "20-minute morning recovery: hot food, feet and final section preparation; offer food according to tolerance; check vest stock and replenish for next agreed meeting.",
       "sweet_tea": null,
       "soup": null,
@@ -2681,7 +2694,8 @@ window.RACE_DATA = {
       "parking_walk_min": 0,
       "recovery_access": "Parking on or immediately beside race route",
       "parking_walk_note": "Very small car park at meeting pin; if full move on.",
-      "jam_halves": 0
+      "jam_halves": 0,
+      "previous_bag_id": "11"
     },
     {
       "checkpoint_id": "aid-findon",
@@ -2736,7 +2750,7 @@ window.RACE_DATA = {
       "honey_halves": 0,
       "marmite_halves": 0,
       "gels": 2,
-      "bag_id": "12",
+      "bag_id": "15",
       "meal_water_review": "Second breakfast or snack; offer food according to tolerance; check vest stock and replenish for next agreed meeting.",
       "sweet_tea": null,
       "soup": null,
@@ -2865,7 +2879,8 @@ window.RACE_DATA = {
       "parking_walk_min": 0,
       "recovery_access": "Parking on or immediately beside race route",
       "parking_walk_note": "Hotel parking at meeting pin; permission required.",
-      "jam_halves": 1
+      "jam_halves": 1,
+      "previous_bag_id": "12"
     },
     {
       "checkpoint_id": "crew-13",
@@ -2884,7 +2899,7 @@ window.RACE_DATA = {
       "honey_halves": 1,
       "marmite_halves": 0,
       "gels": 1,
-      "bag_id": "13",
+      "bag_id": "16",
       "meal_water_review": "Snack; assess final leg; offer food according to tolerance; check vest stock and replenish for next agreed meeting.",
       "sweet_tea": null,
       "soup": null,
@@ -3007,7 +3022,8 @@ window.RACE_DATA = {
       "parking_walk_min": 10,
       "recovery_access": "Walk required to race route",
       "parking_walk_note": "Approximately 360–400 m each way.",
-      "jam_halves": 0
+      "jam_halves": 0,
+      "previous_bag_id": "13"
     },
     {
       "checkpoint_id": "aid-fulking",
@@ -3062,7 +3078,7 @@ window.RACE_DATA = {
       "honey_halves": 0,
       "marmite_halves": 1,
       "gels": 1,
-      "bag_id": "14",
+      "bag_id": "17",
       "meal_water_review": "Lunch or small snack; final reset; offer food according to tolerance; check vest stock and replenish for next agreed meeting.",
       "sweet_tea": null,
       "soup": null,
@@ -3209,7 +3225,8 @@ window.RACE_DATA = {
       "parking_walk_min": 2,
       "recovery_access": "Short walk to race route",
       "parking_walk_note": "Car park at meeting pin; GPX about 36 m away, actual walk may vary.",
-      "jam_halves": 0
+      "jam_halves": 0,
+      "previous_bag_id": "14"
     },
     {
       "checkpoint_id": "aid-clayton",
@@ -3264,7 +3281,7 @@ window.RACE_DATA = {
       "honey_halves": 0,
       "marmite_halves": 0,
       "gels": 1,
-      "bag_id": "15",
+      "bag_id": "18",
       "meal_water_review": "Final top-up; offer food according to tolerance; check vest stock and replenish for next agreed meeting.",
       "sweet_tea": null,
       "soup": null,
@@ -3387,7 +3404,8 @@ window.RACE_DATA = {
       "parking_walk_min": 0,
       "recovery_access": "Parking on or immediately beside race route",
       "parking_walk_note": "Parking at meeting pin; subject to space.",
-      "jam_halves": 1
+      "jam_halves": 1,
+      "previous_bag_id": "15"
     },
     {
       "checkpoint_id": "aid-ditchling",
