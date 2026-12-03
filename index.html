@@ -17,7 +17,7 @@
 #runner-area .timeline strong { font-size: 13px; }
 #runner-area .timeline .status { display: block; color: #c4d3e1; }
 .role-switch button{flex:1}.role-switch{margin:12px 0}#runner-area h2{margin:18px 0 8px}#runner-area label{display:block;margin-bottom:5px}#runner-area p{margin:3px 0}#runner-area .timeline button{border-radius:0}#runner-area .card .distance{line-height:1.2}#runner-area .timeline button:focus-visible{outline-offset:-3px}
-#locate-runner{width:100%;background:#5eead4;color:#10232e;font-weight:700}#runner-location-status{min-height:24px}#crew-legs .line{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 10px}#crew-legs .line small{display:block;margin-top:3px}#crew-legs .leg-distance{white-space:nowrap;text-align:right;align-self:start}.crew-countdown{border-top:3px solid #5eead4}.countdown-value{font-size:1.55rem;font-weight:750;color:#5eead4}.crew-allowances{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:12px;font-size:.85rem}.crew-allowances input{width:100%;margin:4px 0;padding:6px}.info-row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;align-items:baseline;padding:8px 0;border-bottom:1px solid rgba(148,163,184,.18);font-size:1rem;line-height:1.45}.info-row strong{text-align:right;font-size:1rem;font-weight:600;white-space:normal}.stop-block{padding:10px 0 14px;border-bottom:1px solid rgba(148,163,184,.35)}.stop-block h3{margin-bottom:6px}.stop-block p{margin:6px 0}.crew-spare{font-weight:700;font-size:1rem}.stop-block small{display:block;margin-top:8px}@media(max-width:340px){.info-row{grid-template-columns:1fr;gap:2px}.info-row strong{text-align:left}}.food-carbs{width:100%;border-collapse:collapse;table-layout:auto;margin:12px 0}.food-carbs th,.food-carbs td{font-size:1rem;padding:9px 4px;border-bottom:1px solid rgba(148,163,184,.25);text-align:left;vertical-align:top}.food-carbs th:nth-child(n+2),.food-carbs td:nth-child(n+2){text-align:right;white-space:nowrap}.food-carbs .food-total th,.food-carbs .food-total td{font-weight:700;border-top:2px solid rgba(148,163,184,.5)}.food-carbs th:first-child,.food-carbs td:first-child{padding-left:0}</style><link rel="manifest" href="./manifest.webmanifest"><link rel="icon" href="./icon.svg"></head><body><main><header><small class="teal">WINTER ON THE DOWNS · 5–6 DEC 2026</small><h1>Ben – Race Control</h1><p class="warning amber">App version 1.32 · 29 Nov revised route · provisional</p><small id="storage"></small></header><div class="row role-switch" role="group" aria-label="Select role">
+#locate-runner{width:100%;background:#5eead4;color:#10232e;font-weight:700}#runner-location-status{min-height:24px}#crew-legs .line{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 10px}#crew-legs .line small{display:block;margin-top:3px}#crew-legs .leg-distance{white-space:nowrap;text-align:right;align-self:start}.crew-countdown{border-top:3px solid #5eead4}.countdown-value{font-size:1.55rem;font-weight:750;color:#5eead4}.crew-allowances{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:12px;font-size:.85rem}.crew-allowances input{width:100%;margin:4px 0;padding:6px}.info-row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;align-items:baseline;padding:8px 0;border-bottom:1px solid rgba(148,163,184,.18);font-size:1rem;line-height:1.45}.info-row strong{text-align:right;font-size:1rem;font-weight:600;white-space:normal}.stop-block{padding:10px 0 14px;border-bottom:1px solid rgba(148,163,184,.35)}.stop-block h3{margin-bottom:6px}.stop-block p{margin:6px 0}.crew-spare{font-weight:700;font-size:1rem}.stop-block small{display:block;margin-top:8px}@media(max-width:340px){.info-row{grid-template-columns:1fr;gap:2px}.info-row strong{text-align:left}}.food-carbs{width:100%;border-collapse:collapse;table-layout:auto;margin:12px 0}.food-carbs th,.food-carbs td{font-size:1rem;padding:9px 4px;border-bottom:1px solid rgba(148,163,184,.25);text-align:left;vertical-align:top}.food-carbs th:nth-child(n+2),.food-carbs td:nth-child(n+2){text-align:right;white-space:nowrap}.food-carbs .food-total th,.food-carbs .food-total td{font-weight:700;border-top:2px solid rgba(148,163,184,.5)}.food-carbs th:first-child,.food-carbs td:first-child{padding-left:0}.runner-step-nav{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px;margin:10px 0 14px}.runner-step-nav button{min-height:48px;width:100%;font-weight:600}.runner-step-nav button:disabled{opacity:.45;cursor:default}#runner-area #checkpoint{width:100%}</style><link rel="manifest" href="./manifest.webmanifest"><link rel="icon" href="./icon.svg"></head><body><main><header><small class="teal">WINTER ON THE DOWNS · 5–6 DEC 2026</small><h1>Ben – Race Control</h1><p class="warning amber">App version 1.33 · 29 Nov revised route · provisional</p><small id="storage"></small></header><div class="row role-switch" role="group" aria-label="Select role">
 <button id="role-crew" type="button" aria-pressed="true">Crew</button>
 <button id="role-runner" type="button" aria-pressed="false">Runner</button>
 </div>
@@ -28,6 +28,7 @@
 <p id="phone-location" hidden><span id="phone-location-text"></span> · <a id="phone-location-map" target="_blank" rel="noopener noreferrer">View on map</a></p>
 <label for="checkpoint">Preview from a checkpoint</label>
 <select id="checkpoint"></select>
+<div class="runner-step-nav"><button id="runner-prev" type="button" aria-label="Previous checkpoint">‹ Previous</button><button id="runner-next" type="button" aria-label="Next checkpoint">Next ›</button></div>
 <div id="runner-current-stop" aria-live="polite" hidden></div>
 <h2 id="runner-upcoming-heading">What’s next</h2>
 <div id="support" aria-live="polite"></div>
@@ -39,7 +40,7 @@
 <ol class="timeline" id="timeline"></ol>
 </div>
 <div id="crew-area"><div class="row"><button id="homeButton" onclick="showPage('home')">Main menu</button><button id="raceButton" onclick="showPage('race')">Race control</button></div><div id="prepView" hidden></div><div id="raceView"><section><div class="station-picker"><button id="prev" aria-label="Previous station">‹</button><select id="station" aria-label="Select crew station"></select><button id="next" aria-label="Next station">›</button></div><div id="heading"></div></section><nav id="nav"></nav><div id="view"></div></div></div><footer><small>Offline core · navigation links need connectivity · welfare before pace</small></footer></main><script src="./race-data.js"></script><script src="./race-course.js"></script><script>
-const APP_VERSION = '1.32';
+const APP_VERSION = '1.33';
 const data=window.RACE_DATA;
 const driveLegs = [{"from":"start","to":"crew-01","miles":6.8,"estimate":14,"drive":null,"setup":null,"url":"https://www.google.com/maps/dir/?api=1&origin=50.9282171%2C-0.0590166&destination=50.87494764064522%2C0.017498441503114987&travelmode=driving"},{"from":"crew-01","to":"crew-02","miles":13.7,"estimate":24,"drive":null,"setup":null,"url":"https://www.google.com/maps/dir/?api=1&origin=50.87494764064522%2C0.017498441503114987&destination=50.793567%2C0.240117&travelmode=driving"},{"from":"crew-02","to":"crew-03","miles":5.4,"estimate":12,"drive":null,"setup":null,"url":"https://www.google.com/maps/dir/?api=1&origin=50.793567%2C0.240117&destination=50.7587608%2C0.2067612&travelmode=driving"},{"from":"crew-03","to":"crew-04","miles":2.9,"estimate":4,"drive":null,"setup":null,"url":"https://www.google.com/maps/dir/?api=1&origin=50.7587608%2C0.2067612&destination=50.7753706%2C0.1542627&travelmode=driving"},{"from":"crew-04","to":"crew-05","miles":7.1,"estimate":18,"drive":null,"setup":null,"url":"https://www.google.com/maps/dir/?api=1&origin=50.7753706%2C0.1542627&destination=50.825774%2C0.119258&travelmode=driving"},{"from":"crew-05","to":"crew-06","miles":5.9,"estimate":20,"drive":null,"setup":null,"url":"https://www.google.com/maps/dir/?api=1&origin=50.825774%2C0.119258&destination=50.833589%2C0.08344&travelmode=driving"},{"from":"crew-06","to":"crew-07","miles":12.6,"estimate":19,"drive":null,"setup":null,"url":"https://www.google.com/maps/dir/?api=1&origin=50.833589%2C0.08344&destination=50.87025%2C-0.15196&travelmode=driving"},{"from":"crew-07","to":"crew-08","miles":3.9,"estimate":7,"drive":null,"setup":null,"url":"https://www.google.com/maps/dir/?api=1&origin=50.87025%2C-0.15196&destination=50.888247%2C-0.194252&travelmode=driving"},{"from":"crew-08","to":"crew-09","miles":11.5,"estimate":23,"drive":null,"setup":null,"url":"https://www.google.com/maps/dir/?api=1&origin=50.888247%2C-0.194252&destination=50.873962%2C-0.284551&travelmode=driving"},{"from":"crew-09","to":"crew-10","miles":5.3,"estimate":14,"drive":null,"setup":null,"url":"https://www.google.com/maps/dir/?api=1&origin=50.873962%2C-0.284551&destination=50.871887%2C-0.299423&travelmode=driving"},{"from":"crew-10","to":"crew-11","miles":10.6,"estimate":17,"drive":null,"setup":null,"url":"https://www.google.com/maps/dir/?api=1&origin=50.871887%2C-0.299423&destination=50.864934%2C-0.382457&travelmode=driving"},{"from":"crew-11","to":"crew-12","miles":9.9,"estimate":17,"drive":null,"setup":null,"url":"https://www.google.com/maps/dir/?api=1&origin=50.864934%2C-0.382457&destination=50.883126%2C-0.311944&travelmode=driving"},{"from":"crew-12","to":"crew-13","miles":11.6,"estimate":21,"drive":null,"setup":null,"url":"https://www.google.com/maps/dir/?api=1&origin=50.883126%2C-0.311944&destination=50.885444%2C-0.212286&travelmode=driving"},{"from":"crew-13","to":"crew-14","miles":5.6,"estimate":15,"drive":null,"setup":null,"url":"https://www.google.com/maps/dir/?api=1&origin=50.885444%2C-0.212286&destination=50.905495%2C-0.148269&travelmode=driving"},{"from":"crew-14","to":"crew-15","miles":4.4,"estimate":9,"drive":null,"setup":null,"url":"https://www.google.com/maps/dir/?api=1&origin=50.905495%2C-0.148269&destination=50.901021%2C-0.104979&travelmode=driving"},{"from":"crew-15","to":"finish","miles":7.3,"estimate":14,"drive":null,"setup":null,"url":"https://www.google.com/maps/dir/?api=1&origin=50.901021%2C-0.104979&destination=50.9282171%2C-0.0590166&travelmode=driving"},{"from":"crew-01","to":"crew-bopeep-out","miles":null,"estimate":15,"drive":null,"setup":null,"confirmed":true,"url":"https://www.google.com/maps/dir/?api=1&origin=50.87494764064522%2C0.017498441503114987&destination=50.825774%2C0.119258&travelmode=driving"},{"from":"crew-bopeep-out","to":"crew-03","miles":null,"estimate":23,"drive":null,"setup":null,"confirmed":true,"url":"https://www.google.com/maps/dir/?api=1&origin=50.825774%2C0.119258&destination=Horsefield%20Car%20Park%2C%20Gilberts%20Drive%2C%20East%20Dean%2C%20BN20%200DJ&travelmode=driving"},{"from":"crew-04","to":"crew-06","miles":null,"estimate":25,"drive":null,"setup":null,"confirmed":true,"url":"https://www.google.com/maps/dir/?api=1&origin=Seven%20Sisters%20Car%20Park%2C%20Exceat%2C%20BN25%204AD&destination=50.833589%2C0.08344&travelmode=driving"},{"from":"crew-06","to":"crew-southease","miles":null,"estimate":25,"drive":null,"setup":null,"confirmed":true,"url":"https://www.google.com/maps/dir/?api=1&origin=50.833589%2C0.08344&destination=50.83012751654368%2C0.02481852200928832&travelmode=driving"},{"from":"crew-southease","to":"crew-07","miles":null,"estimate":20,"drive":null,"setup":null,"confirmed":true,"url":"https://www.google.com/maps/dir/?api=1&origin=50.83012751654368%2C0.02481852200928832&destination=50.87025%2C-0.15196&travelmode=driving"},{"from":"crew-09","to":"crew-11","miles":null,"estimate":35,"drive":null,"setup":null,"confirmed":true,"url":"https://www.google.com/maps/dir/?api=1&origin=50.873962%2C-0.284551&destination=50.864934%2C-0.382457&travelmode=driving"},{"from":"crew-14","to":"finish","miles":null,"estimate":20,"drive":null,"setup":null,"confirmed":true,"url":"https://www.google.com/maps/dir/?api=1&origin=50.905495%2C-0.148269&destination=50.9282171%2C-0.0590166&travelmode=driving"}];
 const plumptonParking = "https://what3words.com/charities.distilled.directly";
@@ -318,6 +319,18 @@ const route = [...data.checkpoints].sort((a,b) => a.sequence-b.sequence).map(sto
   planned: stop.planned_use === 'Yes', status: stop.crew_status, recoveryMinutes: stop.departure32_min-stop.arrival32_min
 }));
 const selector = document.getElementById('checkpoint');
+const previousButton = $('runner-prev'), nextButton = $('runner-next');
+let estimatedPosition = null;
+function runnerStepIndex(direction){
+  if(selector.value !== ''){const index=Number(selector.value)+direction;return index>=0&&index<route.length?index:-1;}
+  if(estimatedPosition===null)return -1;
+  if(direction>0)return route.findIndex(stop=>stop.mile>=estimatedPosition-0.2);
+  for(let i=route.length-1;i>=0;i--)if(route[i].mile<estimatedPosition-0.2)return i;
+  return -1;
+}
+function refreshRunnerNav(){previousButton.disabled=runnerStepIndex(-1)<0;nextButton.disabled=runnerStepIndex(1)<0;}
+function stepRunner(direction){const index=runnerStepIndex(direction);if(index>=0)render(index);}
+previousButton.onclick=()=>stepRunner(-1);nextButton.onclick=()=>stepRunner(1);
 const timeline = document.getElementById('timeline');
 const support = document.getElementById('support');
 const locationStatus = $('runner-location-status');
@@ -338,7 +351,9 @@ function render(index) {
   phoneLocation.hidden = true;
   locateButton.disabled = false;
   locationStatus.textContent = '';
+  estimatedPosition = null;
   selector.value = index;
+  refreshRunnerNav();
   state.runnerCheckpoint = route[index].id;
   save();
   const from = route[index];
@@ -406,7 +421,9 @@ locateButton.onclick = () => {
     } else {
       locationStatus.textContent = `Estimated position · race mile ${mile(estimatedMile)}. Along-course distances are approximate.`;
     }
+    estimatedPosition = estimatedMile;
     selector.value = '';
+    refreshRunnerNav();
     timeline.querySelectorAll('[aria-current]').forEach(button => button.removeAttribute('aria-current'));
     showUpcoming({mile:estimatedMile}, route.filter(stop => stop.mile >= estimatedMile - 0.2));
   }, () => {
@@ -421,7 +438,7 @@ timeline.innerHTML = route.map((stop,i) => {
   <span><strong>${escapeHtml(title(stop))}</strong> ${stop.type==='Crew'?`<small>Planned stop: ${stop.recoveryMinutes} min</small>`:''}${stop.type==='Crew'&&!stop.planned?`<small class="status">${escapeHtml(stop.status)}</small>`:''}</span>
   <span class="delta">${i?'+'+mile(stop.mile-route[i-1].mile)+' mi':''}</span></button></li>`;
 }).join('');
-selector.onchange = () => render(Number(selector.value));
+selector.onchange = () => {if(selector.value!=='')render(Number(selector.value));};
 timeline.onclick = event => {
   const button = event.target.closest('button');
   if (button) {
